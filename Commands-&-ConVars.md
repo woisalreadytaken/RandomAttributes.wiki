@@ -1,4 +1,4 @@
-## Command
+## Commands
 
 - `sm_ra_refreshattributes` - Refreshes the attributes config.
 - `sm_ra_refreshsettings` - Refreshes the gamemode/map settings config.
